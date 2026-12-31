@@ -1,0 +1,16 @@
+{
+  "name": "starsai",
+  "owner": {
+    "name": "Sepehr Pakbaz"
+  },
+  "metadata": {
+    "description": "StarsAI plugins for Claude"
+  },
+  "plugins": [
+    {
+      "name": "starsai-career-coach",
+      "source": "./",
+      "description": "Career coaching for the AI era."
+    }
+  ]
+}
