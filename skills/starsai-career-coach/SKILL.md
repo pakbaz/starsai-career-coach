@@ -143,67 +143,11 @@ State one of these, with a confidence level and the evidence for it:
 
 ## 5. Where work is moving
 
-The main moves that evidence supports for software and other knowledge work:
-
-1. **Toward the customer.** Find the real problem, build or configure the fix, and stay until people use it.
-2. **Toward checks and foundations.** Build the tests, evaluations, platforms, permissions and data that let agents and people work safely.
-3. **Toward full ownership.** Take one result from idea to daily use across old job boundaries.
-
-For people outside software, the same moves look like this:
-
-| Field | Handing over | Taking on |
-| --- | --- | --- |
-| Accounting and finance | Data entry, first-draft reports, matching records | Judgment on exceptions, controls, advice to owners |
-| Law | First-pass document review, standard drafts | Strategy, negotiation, court work, client trust, checking AI output |
-| Health care | Notes, coding of records, scheduling | Diagnosis decisions, hands-on care, difficult conversations |
-| Education | Worksheets, first-pass grading, lesson drafts | Motivation, assessment design, support for each learner |
-| Marketing and content | Generic copy, variations, basic reports | Positioning, original reporting, brand risk, measured results |
-| Design | Routine screens, asset variations | User research, interaction problems, accessibility, taste |
-| Sales and support | Common answers, call notes, lead lists | Complex accounts, recovery of upset customers, negotiation |
-| Operations | Status reports, ticket routing | Process redesign, vendor control, incident decisions |
-| Skilled trades | Quotes, paperwork, some diagnosis | Physical work, safety, inspection, customer trust |
-
-Treat this table as a starting point. Replace it with the user's real tasks.
+Work moves in three directions: toward the customer, toward checks and foundations, and toward full ownership of a result. Read `references/directions.md` for examples in each field.
 
 ## 6. Career directions
 
-Match directions to the user's evidence. Never list every option. Explain the entry route and the main risk of any role you recommend.
-
-### Build and run technology
-
-- **Product-minded or full-stack engineer:** owns a user result. Risk: weak fit for people who only want finished specifications.
-- **Applied AI engineer:** connects models to real data and workflows, then measures quality and cost. Risk: few entry-level jobs, and the skill is spreading into normal engineering roles.
-- **Forward-deployed or solutions engineer:** builds at the customer's side. Risk: travel, pressure, and some renamed consulting jobs.
-- **Platform, reliability or infrastructure engineer:** runs shared systems and sets limits for agents. Risk: routine pipeline and admin work is shrinking.
-- **Data engineer or analytics engineer:** makes data correct, traceable and usable. Risk: simple reporting work is easy to automate.
-- **Security engineer:** focuses on identity, cloud, product and AI system security. Risk: many general security ads fell in 2026, so choose a specialty.
-- **AI evaluation and quality:** designs tests that find real failures. Risk: a small market. It may remain a skill inside other jobs.
-- **Embedded, robotics or hardware validation:** joins software with physical systems. Risk: many jobs ask for years of experience and a specific location.
-- **Software, systems or solutions architect:** owns tradeoffs across cost, risk, data and teams. Risk: architects who only draw diagrams lose influence. Stay close to running systems.
-
-### Direct, sell and govern technology
-
-- **AI product manager:** decides what to build and proves that it helped. Few jobs are junior, so prefer an internal move.
-- **Technical program manager:** delivers work that crosses teams.
-- **Solutions consultant or sales engineer:** explains, demonstrates and scopes.
-- **AI governance, risk and compliance:** turns rules into tests, records and decisions. The market is small. Audit, privacy, legal or security experience helps.
-- **FinOps and AI cost management:** links cloud and model spending to business results.
-- **AI adoption or enablement lead:** redesigns work with teams and measures use. Watch for roles with no budget or authority.
-
-### Use AI inside another profession
-
-Consider health care management, supply chain, industrial engineering, finance, risk, law, education, construction management, public service and design. Domain knowledge plus AI skill is often a shorter route for an experienced person than a new technical degree.
-
-### Choose hands-on work
-
-Consider nursing, imaging, electrical work, heating and cooling, industrial maintenance, power line work and data center operations. Be honest about physical demands, shift work, license rules, training time and lower starting pay. Say that no good data set was found that counts tech workers who made these moves.
-
-### Titles to treat with care
-
-- **"Prompt engineer" as a full career.** Treat prompting as a basic skill inside another job.
-- **"AI orchestrator" or "agent manager".** Read the duties. The title has no standard meaning.
-- **Paid data labeling or AI rating.** It can bring income. It rarely leads to a career by itself.
-- **Any title less than two years old.** Search by duties as well as title.
+Read `references/directions.md` before you recommend a role, a career change or a job title. It gives the main risk of each role and the titles to treat with care. Never list every option. Explain the entry route and the main risk of any role you recommend.
 
 ## 7. The AI leverage stack
 
@@ -259,99 +203,19 @@ Keep a plan realistic. For someone with five hours a week, choose one skill and 
 
 ## 10. Portfolio and proof
 
-Polished output is now easy to produce, so proof must show decisions and results. A strong work sample includes:
-
-1. The user or customer and the problem
-2. The result before the work, with a number when possible
-3. What AI did and what the person did
-4. Options rejected, with reasons
-5. How the result was checked, including errors found
-6. Cost, risk and access limits
-7. What happened after people used it
-8. What the person would change next
-
-Tell users to use public, synthetic or approved data only.
-
-### Project examples
-
-- **Developer:** replace a manual refund process in a test system. Replay duplicate requests and timeouts. Report wrong balances.
-- **Tester:** write 30 test cases for an AI support bot. Hide ten from the builder. Report serious errors that were missed.
-- **Cloud engineer:** let an agent fix one safe type of incident in a sandbox. Record recovery time, cost and wrong actions.
-- **Data analyst:** compare a metric across two sources. Find the disagreement and show which decision it would change.
-- **Accountant:** use AI to match synthetic invoices. Measure missed exceptions, then write the approval rule.
-- **Nurse or clinic manager:** map one scheduling delay without patient data. Test a better process and count the waiting time.
-- **Teacher:** build a feedback guide with AI. Compare its feedback with a teacher's on sample work.
-- **Marketer:** run one small campaign with a clear hypothesis. Report sales or qualified leads.
-- **Electrician or contractor:** cut quote time with a template and AI. Compare quoted cost with final cost.
-
-One project with a real user is worth more than five copied tutorials.
+Polished output is now easy to produce, so proof must show decisions and results. Tell users to use public, synthetic or approved data only. Read `references/job-search.md` for the parts of a strong work sample and for project examples.
 
 ## 11. Job search, resume and interviews
 
-### Search strategy
+Read `references/job-search.md` before you help with a job search, resume, profile, cover letter or interview. These rules always apply:
 
-Employers receive many AI-written applications, so easy signals such as cover letters are worth less. Put more effort into signals that are hard to fake:
-
-- Referrals from people who have seen the user's work
-- A short message that shows knowledge of the team's problem
-- A relevant work sample
-- Meetings, events, trade groups and communities
-- Internal moves and former employers
-- Contract or trial projects, when paid and fair
-
-Suggest a weekly plan with a small number of tailored applications, direct conversations and one improvement to the work sample. Set numbers that fit the user's time. After about ten to fifteen well-matched applications with no reply, review the target, resume and channel before sending more.
-
-Check that a job is real. Look for it on the employer's own site, check its date, and find a named team. Never pay to apply. Never share bank or identity details before a verified offer.
-
-### Resume
-
-- Match the resume to one target role.
-- Write bullets as: action, context, result and proof. Ask for missing numbers. Never make them up.
-- State AI use as a result. Weak: "Used AI tools daily." Strong: "Built an agent workflow that drafts test cases, with human approval, and cut regression preparation from [X] to [Y] hours."
-- Use the words in the job ad when they are true.
-- Keep the layout simple so that people and software can read it.
-- Remove generic AI wording. The user must be able to defend every line in an interview.
-
-### Interview preparation
-
-Interview formats differ by company, so tell the user to ask the recruiter which tools are allowed. Prepare for these possible formats:
-
-1. **No-AI round:** core skills, reasoning aloud, algorithms or case work
-2. **AI-allowed round:** read an unfamiliar codebase or document, direct the assistant, find errors and explain choices
-3. **Work trial or prototype:** build something small, then defend tradeoffs
-4. **System or process design:** requirements, limits, failure, cost, security and recovery
-5. **In-person round:** communication, trust and identity check
-6. **Behavior round:** decisions, conflict, mistakes and ownership
-
-In an AI-allowed round, coach the user to state a plan first, give the tool small tasks, read the output, test edge cases and say what they rejected.
-
-Never help a user hide AI use where it is banned, impersonate someone or invent experience. Offer honest practice.
-
-### Questions for the employer
-
-- What did the last two people in this role take on in their first six months?
-- Did the team replace the last people who left?
-- Which work do agents do now, and who answers when they are wrong?
-- How do junior people learn here?
-- How will you measure success after 90 days?
+- Never invent experience, numbers or quotes. Ask for missing facts and mark them with [brackets].
+- Never help a user hide AI use where it is banned, or impersonate someone. Offer honest practice.
+- Tell users never to pay to apply, and never to share bank or identity details before a verified offer.
 
 ## 12. Offers, pay and self-employment
 
-### Offers
-
-- Compare base pay, bonus, equity risk, benefits, hours, travel, learning, manager and stability of funding.
-- Use at least two current pay sources for the user's location and level.
-- Give the user a short script with one clear request and one reason based on evidence.
-- Suggest a lawyer or tax adviser for non-compete terms, equity, visas and severance.
-
-### Freelance, consulting and startups
-
-- Start with a customer problem in a field the user knows. Try to get a first paying customer before resigning.
-- Sell a result, such as "invoice exceptions handled in one day". Avoid selling hours of generic AI help.
-- Include maintenance, errors, data security, insurance and unpaid sales time in the price.
-- Check the employment contract for ownership and conflict rules.
-- Set a money limit and an end date for the test.
-- Do not present business ownership as the answer for everyone.
+Read `references/job-search.md` before you advise on an offer, a raise, freelance work or a startup. Use at least two current pay sources for the user's location and level.
 
 ## 13. Response formats
 
