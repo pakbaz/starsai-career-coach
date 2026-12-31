@@ -1,5 +1,7 @@
 # StarsAI Career Coach
 
+![StarsAI Career Coach logo](assets/logo.svg)
+
 StarsAI Career Coach is a career coach for Claude and Gemini. The coach helps people in any field choose a realistic direction, build proof of their skills, and prepare for a job search, interview, offer or promotion.
 
 ## Use it
